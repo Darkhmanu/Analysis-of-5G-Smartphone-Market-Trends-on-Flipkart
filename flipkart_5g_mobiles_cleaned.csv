@@ -1,0 +1,564 @@
+brand,ram,rom,battery,processor,rating,mrp,final_price,discount,display_inch,display_resolution
+motorola,4,128,5000,mediatek dimensity,4.2,12499,9999,20,6.72,full hd
+poco,6,128,5160,qualcomm snapdragon,4.1,12999,10499,19.23,6.88,hd
+poco,4,64,5160,qualcomm snapdragon,4.2,,10999,0,6.88,hd
+poco,4,128,5160,qualcomm snapdragon,4.2,11499,8999,21.74,6.88,hd
+motorola,4,128,5000,mediatek dimensity,4.2,12499,9999,20,6.72,full hd
+poco,6,128,5160,qualcomm snapdragon,4.1,12999,10499,19.23,6.88,hd
+vivo,8,128,5700,mediatek dimensity,4.5,23499,20999,10.64,6.77,unknown
+vivo,8,128,5700,mediatek dimensity,4.5,23499,20999,10.64,6.77,unknown
+motorola,8,128,7000,qualcomm snapdragon,4.4,18999,16999,10.53,6.7,full hd
+poco,6,128,5160,qualcomm snapdragon,4.1,12999,10499,19.23,6.88,hd
+poco,4,64,5160,qualcomm snapdragon,4.2,,10999,0,6.88,hd
+realme,6,128,6000,qualcomm snapdragon,4.3,14999,11410,23.93,6.67,unknown
+redmi,6,128,5110,mediatek dimensity,4.3,19999,13499,32.5,6.67,full hd
+poco,8,128,5160,qualcomm snapdragon,4.2,13999,11499,17.86,6.88,hd
+poco,4,64,5160,qualcomm snapdragon,4.2,,10999,0,6.88,hd
+poco,4,128,5160,qualcomm snapdragon,4.2,11499,8999,21.74,6.88,hd
+vivo,6,128,6500,mediatek dimensity,4.4,17999,15499,13.89,6.72,unknown
+vivo,6,128,6000,mediatek dimensity,4.4,14999,12999,13.33,6.74,hd
+vivo,8,256,6500,mediatek dimensity,4.4,20999,18499,11.91,6.72,unknown
+poco,8,128,5160,qualcomm snapdragon,4.2,13999,11499,17.86,6.88,hd
+realme,4,128,6000,qualcomm snapdragon,4.3,13999,10999,21.43,6.67,unknown
+poco,8,128,5030,qualcomm snapdragon,4.2,17999,10893,39.48,6.79,full hd
+oppo,4,128,6000,mediatek dimensity,4.4,15999,12499,21.88,6.67,hd
+nothing,8,256,5000,mediatek dimensity,4.4,24999,20999,16,6.77,unknown
+vivo,8,128,6500,mediatek dimensity,4.4,19499,16499,15.39,6.72,unknown
+poco,8,128,5030,qualcomm snapdragon,4.2,17999,10800,40,6.79,full hd
+motorola,8,128,5000,mediatek dimensity,4.3,15499,12499,19.36,6.72,full hd
+poco,8,128,5030,qualcomm snapdragon,4.2,17999,11199,37.78,6.79,full hd
+vivo,4,128,6000,mediatek dimensity,4.4,13999,11999,14.29,6.74,hd
+redmi,4,128,5160,qualcomm snapdragon,4.2,13999,10110,27.78,6.88,hd
+vivo,8,256,6000,mediatek dimensity,4.3,16999,14999,11.77,6.74,hd
+vivo,4,128,6000,mediatek dimensity,4.4,13999,11999,14.29,6.74,hd
+poco,4,128,5160,qualcomm snapdragon,4.2,11499,8999,21.74,6.88,hd
+motorola,8,128,5000,qualcomm snapdragon,4.4,20999,15999,23.81,6.67,full hd
+motorola,8,128,7000,qualcomm snapdragon,4.5,17999,14999,16.67,6.72,full hd
+nothing,8,128,5000,mediatek dimensity,4.4,22999,18999,17.39,6.77,unknown
+motorola,4,128,5000,mediatek dimensity,4.2,12499,9999,20,6.72,full hd
+samsung,4,128,5000,mediatek dimensity,4.2,15499,9999,35.49,6.7,hd
+redmi,6,128,5110,mediatek dimensity,4.3,19999,13499,32.5,6.67,full hd
+vivo,8,256,5700,mediatek dimensity,4.5,24999,22999,8,6.77,unknown
+realme,8,128,6000,mediatek dimensity,4.4,17999,14999,16.67,6.72,full hd
+tecno,8,128,5000,mediatek dimensity,4.2,14999,9529,36.47,6.67,hd
+motorola,8,256,5500,mediatek dimensity,4.4,25999,22999,11.54,6.67,unknown
+vivo,8,128,6500,mediatek dimensity,4.4,19499,16499,15.39,6.72,unknown
+poco,8,256,5110,mediatek dimensity,4.3,20999,16999,19.05,6.67,full hd
+motorola,8,256,5500,mediatek dimensity,4.4,25999,22999,11.54,6.67,unknown
+redmi,6,128,5160,qualcomm snapdragon,4.2,12999,10088,22.39,6.88,unknown
+poco,8,128,7000,qualcomm snapdragon,4.3,17999,14999,16.67,6.9,unknown
+nothing,8,128,5000,mediatek dimensity,4.4,22999,18999,17.39,6.77,unknown
+samsung,4,64,5000,mediatek dimensity,4.2,12499,8999,28,6.7,hd
+realme,6,128,7000,mediatek dimensity,4.4,17999,15999,11.11,6.72,full hd
+samsung,8,128,5000,samsung exynos,4.4,33999,19999,41.18,6.6,full hd
+redmi,8,128,5030,mediatek dimensity,4.2,19999,12830,35.85,6.79,unknown
+redmi,6,128,5110,mediatek dimensity,4.3,19999,13499,32.5,6.67,full hd
+poco,8,128,5160,qualcomm snapdragon,4.2,13999,11499,17.86,6.88,hd
+redmi,4,64,5160,mediatek dimensity,4.3,10999,8540,22.36,6.88,unknown
+samsung,8,256,5000,samsung exynos,4.4,36999,21999,40.54,6.6,full hd
+samsung,8,128,5000,samsung exynos,4.4,33999,19999,41.18,6.6,full hd
+motorola,8,256,5500,qualcomm snapdragon,4.4,22999,19999,13.04,6.67,full hd
+redmi,4,128,5160,qualcomm snapdragon,4.2,13999,10499,25,6.88,hd
+samsung,8,128,5000,samsung exynos,4.4,33999,19999,41.18,6.6,full hd
+samsung,6,128,5000,samsung exynos,4.3,22999,17499,23.91,6.7,full hd
+vivo,6,128,6500,mediatek dimensity,4.4,17999,15499,13.89,6.72,unknown
+redmi,8,128,5030,mediatek dimensity,4.2,19999,12774,36.13,6.79,unknown
+vivo,8,256,6500,mediatek dimensity,4.4,20999,18499,11.91,6.72,unknown
+samsung,8,256,5000,samsung exynos,4.4,36999,21999,40.54,6.6,full hd
+samsung,6,128,5000,samsung exynos,4.3,22999,17499,23.91,6.7,full hd
+vivo,6,128,6500,mediatek dimensity,4.4,17999,15499,13.89,6.72,unknown
+redmi,6,128,5160,qualcomm snapdragon,4.2,14999,10661,28.92,6.88,hd
+samsung,8,256,5000,samsung exynos,4.2,29999,21999,26.67,6.7,full hd
+samsung,6,128,5000,samsung exynos,4.3,25499,17499,31.37,6.7,full hd
+nothing,8,256,5000,qualcomm snapdragon,4.5,29999,26999,10,6.77,full hd
+samsung,4,128,5000,samsung exynos,4.1,11999,9757,18.68,6.7,unknown
+realme,12,512,6000,qualcomm snapdragon,4.4,39999,29999,25,6.83,unknown
+samsung,8,128,5000,samsung exynos,4.4,33999,19999,41.18,6.6,full hd
+samsung,6,128,5000,samsung exynos,4.3,22999,17499,23.91,6.7,full hd
+samsung,6,128,5000,samsung exynos,4.3,22999,17499,23.91,6.7,full hd
+motorola,8,128,6720,mediatek dimensity,4.3,19999,17999,10,6.7,hd
+nothing,8,256,5000,mediatek dimensity,4.4,24999,20999,16,6.77,unknown
+samsung,8,256,5000,samsung exynos,4.2,29999,21999,26.67,6.7,full hd
+samsung,6,128,5000,samsung exynos,4.3,25499,17499,31.37,6.7,full hd
+samsung,6,128,5000,mediatek dimensity,4.2,17499,13999,20,6.657,full hd
+realme,8,256,6000,qualcomm snapdragon,4.4,35999,23999,33.33,6.83,unknown
+vivo,8,256,5700,mediatek dimensity,4.5,24999,22999,8,6.77,unknown
+realme,4,128,6000,mediatek dimensity,4.4,12999,11999,7.69,6.67,unknown
+samsung,8,256,5000,samsung exynos,4.2,29999,21999,26.67,6.7,full hd
+samsung,8,128,5000,samsung exynos,4.2,26999,18999,29.63,6.7,full hd
+vivo,8,256,7300,qualcomm snapdragon,4.5,27999,24999,10.71,6.77,unknown
+vivo,8,128,6500,mediatek dimensity,4.4,19499,16499,15.39,6.72,unknown
+samsung,8,128,5000,samsung exynos,4.2,26999,18999,29.63,6.7,full hd
+google,16,256,4870,google tensor,4.6,,109999,0,6.3,quad hd
+oppo,6,128,6000,mediatek dimensity,4.5,16999,13999,17.65,6.67,hd
+iqoo,8,256,6000,qualcomm snapdragon,4.3,16999,15099,11.18,6.74,unknown
+redmi,6,128,5160,qualcomm snapdragon,4.2,14999,10857,27.62,6.88,hd
+motorola,8,128,5000,mediatek dimensity,4.3,15499,12499,19.36,6.72,full hd
+samsung,6,128,5000,samsung exynos,4.3,22999,17499,23.91,6.7,full hd
+samsung,6,128,5000,samsung exynos,4.3,22999,17499,23.91,6.7,full hd
+realme,6,128,6000,mediatek dimensity,4.4,16999,13999,17.65,6.72,full hd
+poco,6,128,5110,mediatek dimensity,4.3,18999,14999,21.05,6.67,full hd
+samsung,8,256,5000,samsung exynos,4.2,29999,21999,26.67,6.7,full hd
+samsung,6,128,5000,samsung exynos,4.3,25499,17499,31.37,6.7,full hd
+samsung,4,128,5000,mediatek dimensity,4.2,13999,9999,28.57,6.7,hd
+infinix,6,128,5500,mediatek dimensity,4.3,14999,12499,16.67,6.67,hd
+motorola,8,128,5000,mediatek dimensity,4.3,15499,12499,19.36,6.72,full hd
+redmi,4,64,5160,mediatek dimensity,4.3,10999,8499,22.73,6.88,unknown
+samsung,8,256,5000,samsung exynos,4.2,29999,21999,26.67,6.7,full hd
+samsung,8,128,5000,samsung exynos,4.2,26999,18999,29.63,6.7,full hd
+realme,8,256,7000,mediatek dimensity,4.4,31999,27999,12.5,6.8,unknown
+vivo,8,256,6500,mediatek dimensity,4.4,20999,18499,11.91,6.72,unknown
+samsung,8,128,5000,samsung exynos,4.2,26999,18999,29.63,6.7,full hd
+google,16,256,4870,google tensor,4.6,,109999,0,6.3,quad hd
+oneplus,8,256,6800,qualcomm snapdragon,4.5,34999,31772,9.22,6.83,full hd
+nothing,8,128,5000,mediatek dimensity,4.4,22999,18999,17.39,6.77,unknown
+samsung,8,128,5000,samsung exynos,4.4,42999,24526,42.96,6.6,full hd
+samsung,4,64,5000,mediatek dimensity,4.2,13999,8999,35.72,6.7,hd
+samsung,8,128,5000,samsung exynos,4.2,26999,18999,29.63,6.7,full hd
+google,16,256,4870,google tensor,4.6,,109999,0,6.3,quad hd
+tecno,8,128,5000,mediatek dimensity,4.2,14999,9529,36.47,6.67,hd
+realme,8,256,7000,mediatek dimensity,4.3,21999,20999,4.55,6.8,unknown
+samsung,6,128,5000,samsung exynos,4.3,22999,17499,23.91,6.7,full hd
+samsung,6,128,5000,samsung exynos,4.3,22999,17499,23.91,6.7,full hd
+google,12,256,4970,google tensor,4.5,,79999,0,6.3,quad hd
+samsung,8,256,4000,qualcomm snapdragon,4.6,79999,51999,35,6.2,full hd
+oppo,8,128,7000,qualcomm snapdragon,4.5,22999,19999,13.04,6.67,unknown
+infinix,6,128,5500,mediatek dimensity,4.4,19999,16999,15,6.78,full hd
+samsung,8,256,5000,samsung exynos,4.2,29999,21999,26.67,6.7,full hd
+samsung,6,128,5000,samsung exynos,4.3,25499,17499,31.37,6.7,full hd
+vivo,12,256,7300,qualcomm snapdragon,4.5,29999,26999,10,6.77,unknown
+vivo,8,256,7300,qualcomm snapdragon,4.5,27999,24999,10.71,6.77,unknown
+samsung,8,256,5000,samsung exynos,4.2,29999,21999,26.67,6.7,full hd
+samsung,8,128,5000,samsung exynos,4.2,26999,18999,29.63,6.7,full hd
+vivo,12,256,7300,qualcomm snapdragon,4.5,29999,26999,10,6.77,unknown
+motorola,8,128,5500,qualcomm snapdragon,4.4,20999,18999,9.52,6.67,full hd
+redmi,4,128,5160,mediatek dimensity,4.3,11999,9072,24.39,6.88,unknown
+oppo,8,256,7000,qualcomm snapdragon,4.5,24999,21999,12,6.67,unknown
+samsung,8,128,5000,samsung exynos,4.2,26999,18999,29.63,6.7,full hd
+google,16,256,4870,google tensor,4.6,,109999,0,6.3,quad hd
+poco,6,128,5110,mediatek dimensity,4.3,18999,14999,21.05,6.67,full hd
+vivo,8,256,7300,qualcomm snapdragon,4.5,27999,24999,10.71,6.77,unknown
+samsung,8,128,5000,samsung exynos,4.2,26999,18999,29.63,6.7,full hd
+google,16,256,4870,google tensor,4.6,,109999,0,6.3,quad hd
+samsung,8,128,4700,samsung exynos,4.5,59999,35999,40,6.7,full hd
+samsung,8,128,5000,samsung exynos,4.4,33999,19999,41.18,6.6,full hd
+oppo,4,128,6000,mediatek dimensity,4.4,15999,12499,21.88,6.67,hd
+oneplus,8,256,7100,qualcomm snapdragon,4.5,26999,26803,0.73,6.77,unknown
+samsung,6,128,5000,samsung exynos,4.3,22999,17499,23.91,6.7,full hd
+samsung,6,128,5000,samsung exynos,4.3,22999,17499,23.91,6.7,full hd
+samsung,8,256,4000,qualcomm snapdragon,4.6,79999,51999,35,6.2,full hd
+oppo,8,128,6000,mediatek dimensity,4.5,18999,15999,15.79,6.67,hd
+samsung,8,256,5000,samsung exynos,4.2,29999,21999,26.67,6.7,full hd
+samsung,6,128,5000,samsung exynos,4.3,25499,17499,31.37,6.7,full hd
+poco,8,256,5500,mediatek dimensity,4.3,27999,19999,28.57,6.67,unknown
+nothing,8,256,5000,qualcomm snapdragon,4.5,34999,31999,8.57,6.77,full hd
+oppo,6,128,6000,mediatek dimensity,4.5,16999,13999,17.65,6.67,hd
+samsung,8,256,4700,samsung exynos,4.5,65999,39999,39.39,6.7,full hd
+samsung,8,256,5000,samsung exynos,4.2,29999,21999,26.67,6.7,full hd
+samsung,8,128,5000,samsung exynos,4.2,26999,18999,29.63,6.7,full hd
+samsung,8,256,4700,samsung exynos,4.5,65999,39999,39.39,6.7,full hd
+nothing,12,256,5000,qualcomm snapdragon,4.4,36999,33999,8.11,6.77,full hd
+samsung,8,128,5000,samsung exynos,4.2,26999,18999,29.63,6.7,full hd
+google,16,256,4870,google tensor,4.6,,109999,0,6.3,quad hd
+motorola,16,512,6000,mediatek dimensity,4.4,42999,37999,11.63,6.7,unknown
+iqoo,8,256,6000,qualcomm snapdragon,4.3,16999,15099,11.18,6.74,unknown
+realme,8,128,6000,mediatek dimensity,4.4,17999,14999,16.67,6.72,full hd
+samsung,6,128,5000,samsung exynos,4.3,22999,14994,34.81,6.7,unknown
+samsung,8,128,5000,samsung exynos,4.2,26999,18999,29.63,6.7,full hd
+google,16,256,4870,google tensor,4.6,,109999,0,6.3,quad hd
+iqoo,6,128,6000,qualcomm snapdragon,4.3,14999,12968,13.54,6.74,unknown
+iqoo,4,128,6000,qualcomm snapdragon,4.2,13999,11990,14.35,6.74,unknown
+samsung,6,128,5000,samsung exynos,4.3,22999,17499,23.91,6.7,full hd
+samsung,6,128,5000,samsung exynos,4.3,22999,17499,23.91,6.7,full hd
+nothing,8,128,5000,qualcomm snapdragon,4.5,32999,29999,9.09,6.77,full hd
+poco,8,256,6550,mediatek dimensity,4.3,31999,23999,25,6.67,unknown
+redmi,8,256,7000,mediatek dimensity,4.3,19999,16917,15.41,6.9,unknown
+oneplus,12,256,7100,qualcomm snapdragon,4.4,28999,28972,0.09,6.77,unknown
+samsung,8,256,5000,samsung exynos,4.2,29999,21999,26.67,6.7,full hd
+samsung,6,128,5000,samsung exynos,4.3,25499,17499,31.37,6.7,full hd
+redmi,4,64,5160,mediatek dimensity,4.3,10999,8499,22.73,6.88,unknown
+oneplus,8,256,6800,qualcomm snapdragon,4.5,34999,32480,7.2,6.83,unknown
+samsung,8,256,5000,samsung exynos,4.2,29999,21999,26.67,6.7,full hd
+samsung,8,128,5000,samsung exynos,4.2,26999,18999,29.63,6.7,full hd
+oneplus,8,256,7100,qualcomm snapdragon,4.5,26999,26968,0.11,6.77,unknown
+oneplus,8,128,5500,qualcomm snapdragon,4.4,20999,18499,11.91,6.67,unknown
+oneplus,8,128,5500,qualcomm snapdragon,4.4,24999,20420,18.32,6.7,unknown
+oneplus,8,128,5500,qualcomm snapdragon,4.4,20999,18499,11.91,6.67,unknown
+samsung,8,128,5000,samsung exynos,4.2,26999,18999,29.63,6.7,full hd
+google,16,256,4870,google tensor,4.6,,109999,0,6.3,quad hd
+realme,6,128,6000,mediatek dimensity,4.4,16999,13999,17.65,6.72,full hd
+infinix,6,128,5500,mediatek dimensity,4.4,19999,16999,15,6.78,full hd
+samsung,8,128,5000,samsung exynos,4.2,26999,18999,29.63,6.7,full hd
+google,16,256,4870,google tensor,4.6,,109999,0,6.3,quad hd
+realme,6,0,7000,mediatek dimensity,4.6,17999,16999,5.56,6.8,hd
+iqoo,8,256,6000,qualcomm snapdragon,4.3,16999,15189,10.65,6.74,unknown
+redmi,6,128,5160,qualcomm snapdragon,4.2,14999,10857,27.62,6.88,hd
+vivo,8,128,6500,qualcomm snapdragon,4.5,32999,27999,15.15,6.77,unknown
+poco,12,256,6550,mediatek dimensity,4.4,33999,25999,23.53,6.67,unknown
+vivo,8,256,6500,qualcomm snapdragon,4.5,34999,29999,14.29,6.77,unknown
+vivo,8,128,6500,qualcomm snapdragon,4.5,32999,27999,15.15,6.77,unknown
+vivo,8,256,6500,qualcomm snapdragon,4.5,34999,29999,14.29,6.77,unknown
+realme,6,128,6000,mediatek dimensity,4.4,13999,12999,7.14,6.67,unknown
+realme,6,128,6000,mediatek dimensity,4.4,13999,12999,7.14,6.67,unknown
+lava,8,128,5000,unknown,4,16999,15999,5.88,6.67,unknown
+realme,4,0,7000,mediatek dimensity,4.5,16499,15499,6.06,6.8,hd
+nothing,12,256,5000,qualcomm snapdragon,4.4,36999,33999,8.11,6.77,full hd
+samsung,4,64,5000,mediatek dimensity,4.2,12499,8999,28,6.7,hd
+oneplus,8,128,7100,qualcomm snapdragon,4.5,,24999,0,6.77,unknown
+motorola,8,256,5500,mediatek dimensity,4.4,25999,22999,11.54,6.67,unknown
+realme,8,128,6000,mediatek dimensity,4.4,17999,14999,16.67,6.72,full hd
+samsung,6,128,5000,mediatek dimensity,4.2,19999,14899,25.5,6.7,full hd
+realme,6,128,7000,mediatek dimensity,4.5,18999,17999,5.26,6.8,unknown
+realme,6,128,7000,mediatek dimensity,4.5,18999,17999,5.26,6.8,unknown
+redmi,4,128,5160,qualcomm snapdragon,4.2,13999,10438,25.44,6.88,hd
+redmi,6,128,5160,qualcomm snapdragon,4.2,14999,10661,28.92,6.88,hd
+poco,4,128,5160,qualcomm snapdragon,4.2,11499,8999,21.74,6.88,hd
+realme,4,0,7000,mediatek dimensity,4.5,16499,15499,6.06,6.8,hd
+realme,6,128,7000,mediatek dimensity,4.4,17999,15999,11.11,6.72,full hd
+samsung,8,128,5000,samsung exynos,4.4,33999,19999,41.18,6.6,full hd
+motorola,8,128,5500,qualcomm snapdragon,4.4,20999,18999,9.52,6.67,full hd
+vivo,12,256,6500,qualcomm snapdragon,4.5,36999,31999,13.51,6.77,unknown
+samsung,8,256,5000,samsung exynos,4.4,36999,21999,40.54,6.6,full hd
+samsung,8,128,5000,samsung exynos,4.4,33999,19999,41.18,6.6,full hd
+realme,4,128,6000,mediatek dimensity,4.4,12999,11999,7.69,6.67,unknown
+redmi,4,128,5160,mediatek dimensity,4.3,11999,9072,24.39,6.88,unknown
+iqoo,8,128,6500,qualcomm snapdragon,4.4,18999,16470,13.31,6.7,unknown
+oneplus,8,128,5500,qualcomm snapdragon,4.4,24999,20462,18.15,6.7,unknown
+samsung,8,128,5000,samsung exynos,4.4,33999,19999,41.18,6.6,full hd
+samsung,6,128,5000,samsung exynos,4.3,22999,17499,23.91,6.7,full hd
+oneplus,8,256,6800,qualcomm snapdragon,4.5,34999,32397,7.43,6.83,full hd
+redmi,4,64,5160,qualcomm snapdragon,4.2,12999,9990,23.15,6.88,hd
+samsung,8,256,5000,samsung exynos,4.4,36999,21999,40.54,6.6,full hd
+samsung,6,128,5000,samsung exynos,4.3,22999,17499,23.91,6.7,full hd
+samsung,6,128,5000,samsung exynos,4,15499,11399,26.45,6.7,unknown
+realme,4,128,6000,mediatek dimensity,4.4,12999,11999,7.69,6.67,unknown
+iqoo,8,128,6500,qualcomm snapdragon,4.4,18999,16890,11.1,6.7,unknown
+samsung,8,256,5000,samsung exynos,4.2,29999,21999,26.67,6.7,full hd
+samsung,6,128,5000,samsung exynos,4.3,25499,17499,31.37,6.7,full hd
+realme,8,128,7000,mediatek dimensity,4.3,19999,19499,2.5,6.8,unknown
+samsung,8,128,5000,samsung exynos,4.4,30999,21372,31.06,6.7,full hd
+iqoo,8,256,6500,qualcomm snapdragon,4.4,20499,17950,12.43,6.7,unknown
+realme,8,128,6000,mediatek dimensity,4.4,17999,14988,16.73,6.67,hd
+redmi,8,128,7000,mediatek dimensity,4.3,17999,15700,12.77,6.9,unknown
+redmi,8,128,7000,mediatek dimensity,4.3,17999,15839,12,6.9,unknown
+motorola,8,128,5000,qualcomm snapdragon,4.2,14999,11999,20,6.5,hd
+realme,6,128,6000,mediatek dimensity,4.4,13999,12999,7.14,6.67,unknown
+iqoo,6,128,6000,qualcomm snapdragon,4.3,14999,12983,13.44,6.74,unknown
+oneplus,8,128,7100,qualcomm snapdragon,4.5,24999,24842,0.63,6.77,unknown
+redmi,6,128,7000,mediatek dimensity,4.3,16999,14768,13.12,6.9,unknown
+realme,8,128,7000,mediatek dimensity,4.3,19999,19499,2.5,6.8,unknown
+oneplus,8,256,7100,qualcomm snapdragon,4.5,26999,26821,0.66,6.77,unknown
+redmi,8,256,7000,mediatek dimensity,4.3,19999,16599,17,6.9,unknown
+oneplus,8,128,5500,qualcomm snapdragon,4.4,20999,18498,11.91,6.67,unknown
+samsung,8,128,4000,qualcomm snapdragon,4.6,74999,46999,37.33,6.2,full hd
+motorola,8,256,6000,mediatek dimensity,4.3,36999,29999,18.92,6.7,unknown
+redmi,4,128,5160,qualcomm snapdragon,4.2,13999,10499,25,6.88,hd
+redmi,6,128,7000,mediatek dimensity,4.3,16999,14979,11.88,6.9,unknown
+redmi,8,128,7000,mediatek dimensity,4.3,17999,15470,14.05,6.9,unknown
+redmi,8,256,7000,mediatek dimensity,4.3,19999,16978,15.11,6.9,unknown
+iqoo,6,128,6500,qualcomm snapdragon,4.4,17499,15177,13.27,6.7,unknown
+redmi,6,128,5160,qualcomm snapdragon,4.2,12999,10088,22.39,6.88,unknown
+redmi,6,128,5030,qualcomm snapdragon,4.3,17999,12590,30.05,6.79,full hd
+realme,4,128,6000,mediatek dimensity,4.4,12999,11999,7.69,6.67,unknown
+motorola,8,128,5500,qualcomm snapdragon,4.4,20999,18999,9.52,6.67,full hd
+oneplus,12,256,6000,qualcomm snapdragon,4.5,44999,38420,14.62,6.78,unknown
+oneplus,8,128,7100,qualcomm snapdragon,4.5,24999,24892,0.43,6.77,unknown
+redmi,6,128,7000,mediatek dimensity,4.3,16999,14654,13.79,6.9,unknown
+samsung,4,128,5000,mediatek dimensity,4.2,15499,9999,35.49,6.7,hd
+tecno,8,256,6000,mediatek dimensity,4.4,19999,15999,20,6.78,full hd
+oneplus,12,256,6000,qualcomm snapdragon,4.5,44999,38328,14.82,6.78,unknown
+infinix,8,128,5500,mediatek dimensity,4.3,16999,13999,17.65,6.67,hd
+samsung,6,128,5000,samsung exynos,4.3,25499,17499,31.37,6.7,full hd
+poco,6,128,7000,qualcomm snapdragon,4.3,16999,13999,17.65,6.9,unknown
+motorola,8,128,5000,qualcomm snapdragon,4.3,14999,11999,20,6.5,hd
+samsung,4,128,5000,samsung exynos,4.1,11999,9757,18.68,6.7,unknown
+samsung,8,128,4000,qualcomm snapdragon,4.6,74999,46999,37.33,6.2,full hd
+samsung,8,128,5000,samsung exynos,4.3,23499,19454,17.21,6.7,full hd
+oneplus,12,256,6800,qualcomm snapdragon,4.5,37999,34990,7.92,6.83,unknown
+samsung,6,128,5000,mediatek dimensity,4.2,16999,10999,35.3,6.7,hd
+realme,12,256,6000,mediatek dimensity,4.5,35999,23999,33.33,6.83,unknown
+iqoo,8,128,5700,qualcomm snapdragon,4.4,23499,20480,12.85,6.77,unknown
+iqoo,8,256,5700,qualcomm snapdragon,4.4,24999,22715,9.14,6.77,unknown
+realme,6,128,6000,mediatek dimensity,4.4,16999,13999,17.65,6.72,full hd
+realme,6,128,6000,mediatek dimensity,4.4,16999,13999,17.65,6.72,full hd
+poco,8,128,7000,qualcomm snapdragon,4.3,17999,14999,16.67,6.9,unknown
+realme,8,128,6000,qualcomm snapdragon,4.4,20999,16999,19.05,6.67,full hd
+realme,8,128,6000,qualcomm snapdragon,4.4,20999,16999,19.05,6.67,full hd
+samsung,4,128,5000,mediatek dimensity,4.2,13999,9999,28.57,6.7,hd
+samsung,6,128,5000,samsung exynos,4.3,22999,17499,23.91,6.7,full hd
+realme,8,128,6000,qualcomm snapdragon,4.4,20999,16999,19.05,6.67,full hd
+redmi,6,128,5160,qualcomm snapdragon,4.2,14999,10879,27.47,6.88,hd
+tecno,8,128,6000,mediatek dimensity,4.4,18999,14249,25,6.78,full hd
+oneplus,8,256,5500,qualcomm snapdragon,4.4,23999,22898,4.59,6.67,unknown
+infinix,8,128,5500,mediatek dimensity,4.3,16999,13999,17.65,6.67,hd
+infinix,6,128,5500,mediatek dimensity,4.3,14999,12499,16.67,6.67,hd
+iqoo,12,256,5700,qualcomm snapdragon,4.3,26999,23996,11.12,6.77,unknown
+samsung,4,64,5000,mediatek dimensity,4.1,11999,9037,24.69,6.7,hd
+oneplus,12,256,6800,qualcomm snapdragon,4.5,37999,35086,7.67,6.83,unknown
+realme,8,128,6000,mediatek dimensity,4.4,17999,14328,20.4,6.67,hd
+infinix,6,128,5500,mediatek dimensity,4.3,14999,12499,16.67,6.67,hd
+realme,6,128,6000,mediatek dimensity,4.3,16999,13989,17.71,6.67,hd
+realme,8,128,7000,mediatek dimensity,4.3,19999,19499,2.5,6.8,unknown
+realme,8,256,7000,mediatek dimensity,4.3,21999,20999,4.55,6.8,unknown
+realme,6,128,7000,mediatek dimensity,4.4,20999,17999,14.29,6.77,unknown
+realme,12,256,6000,qualcomm snapdragon,4.4,37999,34999,7.89,6.83,unknown
+realme,12,512,6000,qualcomm snapdragon,4.4,39999,29999,25,6.83,unknown
+realme,8,256,6000,qualcomm snapdragon,4.4,35999,25999,27.78,6.83,unknown
+iqoo,8,256,6500,qualcomm snapdragon,4.4,20499,18290,10.78,6.7,unknown
+realme,8,256,6000,mediatek dimensity,4.4,33999,22999,32.35,6.83,unknown
+realme,6,128,6000,mediatek dimensity,4.3,16999,13436,20.96,6.67,hd
+realme,6,128,6000,mediatek dimensity,4.3,16999,14490,14.76,6.67,hd
+motorola,8,128,5000,qualcomm snapdragon,4.3,14999,11999,20,6.5,hd
+infinix,6,128,5500,mediatek dimensity,4.3,14999,12499,16.67,6.67,hd
+iqoo,8,128,7300,qualcomm snapdragon,4.4,25999,21799,16.15,6.7,unknown
+iqoo,12,256,5700,qualcomm snapdragon,4.3,26999,23700,12.22,6.77,unknown
+realme,6,128,7000,mediatek dimensity,4.4,17999,15999,11.11,6.72,full hd
+samsung,8,128,5000,samsung exynos,4.4,33999,19999,41.18,6.6,full hd
+poco,6,128,7000,qualcomm snapdragon,4.3,16999,13999,17.65,6.9,unknown
+redmi,6,128,5160,qualcomm snapdragon,4.2,12999,10167,21.79,6.88,unknown
+samsung,8,256,5000,samsung exynos,4.4,36999,21999,40.54,6.6,full hd
+samsung,8,128,5000,samsung exynos,4.4,33999,19999,41.18,6.6,full hd
+tecno,8,128,6000,mediatek dimensity,4.4,18999,14249,25,6.78,full hd
+realme,8,128,6000,mediatek dimensity,4.4,17999,14460,19.66,6.67,hd
+realme,6,128,7000,mediatek dimensity,4.4,20999,17999,14.29,6.77,unknown
+realme,6,128,7000,mediatek dimensity,4.4,20999,17999,14.29,6.77,unknown
+samsung,8,128,5000,samsung exynos,4.4,33999,19999,41.18,6.6,full hd
+samsung,6,128,5000,samsung exynos,4.3,22999,17499,23.91,6.7,full hd
+poco,6,128,7000,qualcomm snapdragon,4.3,16999,13999,17.65,6.9,unknown
+realme,12,256,6000,qualcomm snapdragon,4.4,37999,34999,7.89,6.83,unknown
+samsung,8,256,5000,samsung exynos,4.4,36999,21999,40.54,6.6,full hd
+samsung,6,128,5000,samsung exynos,4.3,22999,17499,23.91,6.7,full hd
+google,12,256,4970,google tensor,4.5,,79999,0,6.3,quad hd
+realme,8,128,7000,mediatek dimensity,4.4,21999,18999,13.64,6.77,unknown
+samsung,4,128,5000,samsung exynos,4.3,16499,13390,18.84,6.7,unknown
+realme,6,128,7000,mediatek dimensity,4.4,17999,15999,11.11,6.72,full hd
+samsung,8,128,5000,samsung exynos,4.4,33999,19999,41.18,6.6,full hd
+realme,8,128,6000,mediatek dimensity,4.4,31999,21999,31.25,6.83,unknown
+samsung,6,128,5000,samsung exynos,4.3,17999,14933,17.03,6.7,unknown
+samsung,8,256,5000,samsung exynos,4.4,36999,21999,40.54,6.6,full hd
+samsung,8,128,5000,samsung exynos,4.4,33999,19999,41.18,6.6,full hd
+samsung,8,128,5000,samsung exynos,4.3,19499,16590,14.92,6.7,unknown
+tecno,8,128,5000,mediatek dimensity,4.2,14999,9529,36.47,6.67,hd
+realme,8,128,7000,qualcomm snapdragon,4.4,28999,23999,17.24,6.8,unknown
+samsung,8,128,5000,samsung exynos,4.4,33999,19999,41.18,6.6,full hd
+samsung,6,128,5000,samsung exynos,4.3,22999,17499,23.91,6.7,full hd
+oneplus,8,256,6800,qualcomm snapdragon,4.5,34999,32297,7.72,6.83,full hd
+samsung,8,256,5000,samsung exynos,4.4,36999,21999,40.54,6.6,full hd
+samsung,6,128,5000,samsung exynos,4.3,22999,17499,23.91,6.7,full hd
+samsung,12,256,4400,qualcomm snapdragon,4.2,164999,113990,30.91,7.6,qxga
+realme,6,128,6000,qualcomm snapdragon,4.4,19999,15999,20,6.67,full hd
+iqoo,8,128,5700,qualcomm snapdragon,4.4,23499,20526,12.65,6.77,unknown
+realme,6,128,6000,qualcomm snapdragon,4.4,19999,15999,20,6.67,full hd
+samsung,8,256,5000,samsung exynos,4.2,29999,21999,26.67,6.7,full hd
+samsung,6,128,5000,samsung exynos,4.3,25499,17499,31.37,6.7,full hd
+realme,6,128,6000,qualcomm snapdragon,4.4,19999,15999,20,6.67,full hd
+google,16,256,4870,google tensor,4.6,,109999,0,6.3,quad hd
+tecno,8,256,6000,mediatek dimensity,4.4,19999,15999,20,6.78,full hd
+realme,8,256,7000,mediatek dimensity,4.4,23999,20999,12.5,6.77,unknown
+realme,8,128,7000,mediatek dimensity,4.4,21999,18999,13.64,6.77,unknown
+realme,8,128,7000,mediatek dimensity,4.4,21999,18999,13.64,6.77,unknown
+redmi,4,128,5160,qualcomm snapdragon,4.2,13999,10110,27.78,6.88,hd
+samsung,6,128,5000,mediatek dimensity,4.2,19999,14578,27.11,6.7,full hd
+samsung,6,128,5000,mediatek dimensity,4.2,19999,14459,27.7,6.7,full hd
+poco,8,256,5110,mediatek dimensity,4.3,20999,16999,19.05,6.67,full hd
+poco,12,256,6550,mediatek dimensity,4.4,33999,25999,23.53,6.67,unknown
+samsung,6,128,5000,samsung exynos,4,13999,11395,18.6,6.7,unknown
+realme,12,256,7000,qualcomm snapdragon,4.4,32999,27999,15.15,6.8,unknown
+realme,12,256,6000,mediatek dimensity,4.5,35999,23999,33.33,6.83,unknown
+realme,8,256,6000,qualcomm snapdragon,4.4,22999,18499,19.57,6.67,full hd
+iqoo,8,256,7300,qualcomm snapdragon,4.4,27999,24500,12.5,6.77,unknown
+iqoo,8,128,6400,qualcomm snapdragon,4.5,31999,27434,14.27,6.78,unknown
+redmi,6,128,5030,qualcomm snapdragon,4.3,17999,12718,29.34,6.79,full hd
+realme,6,128,6000,qualcomm snapdragon,4.2,13999,12984,7.25,6.72,unknown
+iqoo,8,256,6400,qualcomm snapdragon,4.5,33999,29990,11.79,6.78,unknown
+motorola,8,256,5000,qualcomm snapdragon,4.3,32999,21999,33.33,6.67,unknown
+redmi,6,128,5160,qualcomm snapdragon,4.2,14999,11499,23.33,6.88,hd
+google,12,256,4970,google tensor,4.5,,79999,0,6.3,quad hd
+iqoo,8,256,6400,qualcomm snapdragon,4.5,33999,29485,13.28,6.78,unknown
+realme,6,128,6000,qualcomm snapdragon,4.2,15999,12770,20.18,6.72,unknown
+redmi,4,128,5160,qualcomm snapdragon,4.2,13999,10499,25,6.88,hd
+realme,8,256,6000,qualcomm snapdragon,4.4,35999,25999,27.78,6.83,unknown
+redmi,6,128,5160,qualcomm snapdragon,4.2,14999,11499,23.33,6.88,hd
+oppo,8,256,6500,qualcomm snapdragon,4.4,30999,21999,29.03,6.7,full hd
+redmi,6,128,5030,qualcomm snapdragon,4.3,17999,12990,27.83,6.79,full hd
+realme,6,128,6000,qualcomm snapdragon,4.2,13999,12984,7.25,6.72,unknown
+xiaomi,12,512,4700,qualcomm snapdragon,4.3,59999,36999,38.33,6.55,unknown
+iqoo,8,256,7000,qualcomm snapdragon,4.5,38999,38500,1.28,6.78,full hd
+redmi,8,256,5110,mediatek dimensity,4.2,22999,17780,22.69,6.67,unknown
+realme,8,256,6000,mediatek dimensity,4.4,33999,22999,32.35,6.83,unknown
+tecno,8,128,5160,mediatek dimensity,4.2,24999,20999,16,6.78,unknown
+realme,8,128,6000,mediatek dimensity,4.4,31999,21999,31.25,6.83,unknown
+redmi,4,64,5160,qualcomm snapdragon,4.2,12999,9499,26.93,6.88,hd
+oneplus,12,256,5850,qualcomm snapdragon,4.5,57999,52380,9.69,6.32,unknown
+oneplus,12,512,5850,qualcomm snapdragon,4.5,62999,57270,9.09,6.32,unknown
+iqoo,12,256,7000,qualcomm snapdragon,4.5,40999,40885,0.28,6.78,full hd
+infinix,8,256,5500,mediatek dimensity,4.4,31999,24999,21.88,6.78,unknown
+realme,12,512,6000,qualcomm snapdragon,4.4,39999,29999,25,6.83,unknown
+tecno,8,128,5500,mediatek dimensity,4.3,19999,17999,10,6.78,unknown
+tecno,6,128,5500,mediatek dimensity,4.4,18999,15999,15.79,6.78,unknown
+motorola,8,128,5000,qualcomm snapdragon,4.3,14999,11999,20,6.5,hd
+samsung,8,128,5000,samsung exynos,4.3,23499,19377,17.54,6.7,full hd
+iqoo,8,256,7300,qualcomm snapdragon,4.4,25999,24650,5.19,6.77,unknown
+oneplus,12,512,5850,qualcomm snapdragon,4.5,62999,56685,10.02,6.32,unknown
+samsung,4,128,5000,samsung exynos,4.1,11700,10299,11.97,6.7,unknown
+realme,6,128,7000,mediatek dimensity,4.4,17999,15999,11.11,6.72,full hd
+samsung,8,128,5000,samsung exynos,4.4,33999,19999,41.18,6.6,full hd
+poco,8,128,7000,qualcomm snapdragon,4.3,17999,14999,16.67,6.9,unknown
+samsung,8,128,4000,qualcomm snapdragon,4.6,74999,46999,37.33,6.2,full hd
+tecno,8,256,6000,mediatek dimensity,4.4,19999,15999,20,6.78,full hd
+realme,8,128,6000,qualcomm snapdragon,4.4,33999,29999,11.77,6.83,unknown
+samsung,8,256,5000,samsung exynos,4.4,36999,21999,40.54,6.6,full hd
+samsung,8,128,5000,samsung exynos,4.4,33999,19999,41.18,6.6,full hd
+poco,4,128,7000,qualcomm snapdragon,4.2,15999,12999,18.75,6.9,unknown
+tecno,8,128,5500,mediatek dimensity,4.3,19999,17999,10,6.78,unknown
+samsung,8,128,5000,samsung exynos,4.4,33999,19999,41.18,6.6,full hd
+samsung,6,128,5000,samsung exynos,4.3,22999,17499,23.91,6.7,full hd
+samsung,8,256,5000,samsung exynos,4.2,29999,21999,26.67,6.7,full hd
+iqoo,8,128,7300,qualcomm snapdragon,4.4,25999,21739,16.39,6.7,unknown
+tecno,6,128,5500,mediatek dimensity,4.4,18999,15999,15.79,6.78,unknown
+poco,8,256,5500,mediatek dimensity,4.3,27999,19999,28.57,6.67,unknown
+samsung,8,256,5000,samsung exynos,4.4,36999,21999,40.54,6.6,full hd
+samsung,6,128,5000,samsung exynos,4.3,22999,17499,23.91,6.7,full hd
+realme,8,256,7000,qualcomm snapdragon,4.4,30999,25999,16.13,6.8,unknown
+realme,8,256,7000,qualcomm snapdragon,4.4,30999,25999,16.13,6.8,unknown
+samsung,6,128,5000,samsung exynos,4.3,25499,17499,31.37,6.7,full hd
+samsung,8,128,5000,samsung exynos,4.2,26999,18999,29.63,6.7,full hd
+oppo,8,128,6500,qualcomm snapdragon,4.4,28999,19288,33.49,6.7,full hd
+realme,12,256,7000,qualcomm snapdragon,4.4,32999,27999,15.15,6.8,unknown
+samsung,12,256,5000,qualcomm snapdragon,4.6,134999,99989,25.93,6.8,quad hd
+oneplus,12,256,5850,qualcomm snapdragon,4.5,57999,53580,7.62,6.32,unknown
+realme,6,128,7000,mediatek dimensity,4.4,17999,15999,11.11,6.72,full hd
+samsung,8,128,5000,samsung exynos,4.4,33999,19999,41.18,6.6,full hd
+realme,8,128,7000,mediatek dimensity,4.3,,22999,0,6.57,full hd
+tecno,6,128,5000,mediatek dimensity,4.3,15999,11999,25,6.67,unknown
+samsung,8,256,5000,samsung exynos,4.4,36999,21999,40.54,6.6,full hd
+samsung,8,128,5000,samsung exynos,4.4,33999,19999,41.18,6.6,full hd
+realme,8,128,7000,mediatek dimensity,4.3,,22999,0,6.57,full hd
+poco,4,128,7000,qualcomm snapdragon,4.2,15999,12999,18.75,6.9,unknown
+oppo,4,64,5100,mediatek dimensity,4.2,14999,13999,6.67,6.67,hd
+tecno,8,128,5160,mediatek dimensity,4.2,24999,20999,16,6.78,unknown
+samsung,8,128,5000,samsung exynos,4.4,33999,19999,41.18,6.6,full hd
+samsung,6,128,5000,samsung exynos,4.3,22999,17499,23.91,6.7,full hd
+tecno,8,128,5160,mediatek dimensity,4.2,24999,20999,16,6.78,unknown
+infinix,8,256,5500,mediatek dimensity,4.4,31999,24999,21.88,6.78,unknown
+samsung,8,256,5000,samsung exynos,4.4,36999,21999,40.54,6.6,full hd
+samsung,6,128,5000,samsung exynos,4.3,22999,17499,23.91,6.7,full hd
+oppo,4,128,6000,mediatek dimensity,4.3,16999,12499,26.47,6.67,unknown
+oppo,4,64,6000,mediatek dimensity,4.3,14999,11499,23.33,6.67,unknown
+samsung,4,64,5000,samsung exynos,4,12499,8995,28.03,6.7,unknown
+samsung,4,64,5000,samsung exynos,4,12499,8999,28,6.7,unknown
+samsung,8,128,5000,samsung exynos,4.4,33999,19999,41.18,6.6,full hd
+samsung,8,256,5000,samsung exynos,4.4,36999,21999,40.54,6.6,full hd
+realme,8,128,7000,mediatek dimensity,4.4,29999,25999,13.33,6.8,unknown
+realme,8,128,7000,mediatek dimensity,4.4,29999,25999,13.33,6.8,unknown
+samsung,8,128,5000,samsung exynos,4.4,33999,19999,41.18,6.6,full hd
+google,16,256,4870,google tensor,4.6,,109999,0,6.3,quad hd
+samsung,6,128,5000,samsung exynos,4.3,17999,14739,18.11,6.7,unknown
+vivo,12,512,5500,mediatek dimensity,4.5,44999,39999,11.11,6.67,full hd
+vivo,8,256,5500,mediatek dimensity,4.5,40999,35999,12.2,6.67,full hd
+vivo,12,256,5500,mediatek dimensity,4.5,42999,37999,11.63,6.67,full hd
+samsung,8,128,5000,samsung exynos,4.4,33999,19999,41.18,6.6,full hd
+samsung,6,128,5000,samsung exynos,4.3,22999,17499,23.91,6.7,full hd
+vivo,12,256,5500,mediatek dimensity,4.5,42999,37999,11.63,6.67,full hd
+samsung,8,128,6000,samsung exynos,4.3,25999,17682,31.99,6.6,unknown
+samsung,8,256,5000,samsung exynos,4.4,36999,21999,40.54,6.6,full hd
+samsung,6,128,5000,samsung exynos,4.3,22999,17499,23.91,6.7,full hd
+samsung,6,128,5000,samsung exynos,4,19999,14550,27.25,6.7,full hd
+infinix,8,128,5500,mediatek dimensity,4.4,24999,19499,22,6.78,unknown
+iqoo,12,256,6400,qualcomm snapdragon,4.5,35999,32227,10.48,6.78,unknown
+tecno,6,128,5000,mediatek dimensity,4.3,15999,11999,25,6.67,unknown
+samsung,6,128,5000,samsung exynos,4.3,25499,17499,31.37,6.7,full hd
+samsung,8,256,5000,samsung exynos,4.2,29999,21999,26.67,6.7,full hd
+redmi,8,128,5030,qualcomm snapdragon,4.2,17999,13000,27.77,6.79,full hd
+oppo,8,128,6000,mediatek dimensity,4.4,32999,22990,30.33,6.7,full hd
+vivo,4,128,5500,mediatek dimensity,4.3,14999,11499,23.33,6.74,unknown
+vivo,4,128,5500,mediatek dimensity,4.3,14999,11499,23.33,6.74,unknown
+infinix,8,256,5500,mediatek dimensity,4.4,24999,19999,20,6.78,full hd
+tecno,6,128,5500,mediatek dimensity,4.4,18999,15999,15.79,6.78,unknown
+iqoo,8,256,7000,qualcomm snapdragon,4.5,38999,37390,4.13,6.78,full hd
+vivo,8,256,6500,mediatek dimensity,4.4,36999,31999,13.51,6.77,full hd
+iqoo,8,128,7300,qualcomm snapdragon,4.4,25999,22247,14.43,6.7,unknown
+iqoo,16,512,7000,qualcomm snapdragon,4.6,45999,45990,0.02,6.78,full hd
+poco,4,128,7000,qualcomm snapdragon,4.2,15999,12999,18.75,6.9,unknown
+redmi,8,128,5110,mediatek dimensity,4.2,22999,17196,25.23,6.67,unknown
+tecno,8,128,6000,mediatek dimensity,4.4,21999,17749,19.32,6.78,full hd
+oppo,8,256,6000,mediatek dimensity,4.4,34999,25999,25.72,6.7,full hd
+samsung,8,256,6000,samsung exynos,4.3,27499,20995,23.65,6.6,unknown
+tecno,4,64,5000,mediatek dimensity,4.1,,11489,0,6.67,hd
+samsung,8,128,5000,samsung exynos,4.2,26999,18999,29.63,6.7,full hd
+vivo,8,256,5500,mediatek dimensity,4.5,40999,35999,12.2,6.67,full hd
+vivo,12,512,5500,mediatek dimensity,4.5,44999,39999,11.11,6.67,full hd
+iqoo,12,256,7000,qualcomm snapdragon,4.5,40999,37940,7.46,6.78,full hd
+motorola,12,256,5000,qualcomm snapdragon,4.4,27999,20999,25,6.7,full hd
+google,6,128,4410,google tensor,4.3,43999,25999,40.91,6.14,full hd
+vivo,4,64,5500,mediatek dimensity,4.3,13999,10499,25,6.74,unknown
+vivo,4,64,5500,mediatek dimensity,4.3,13999,10499,25,6.74,unknown
+realme,8,256,7000,qualcomm snapdragon,4.3,37999,35999,5.26,6.8,unknown
+realme,8,256,7000,mediatek dimensity,4.3,,24999,0,6.57,full hd
+vivo,6,128,5500,mediatek dimensity,4.2,16499,12999,21.21,6.74,unknown
+poco,12,512,7550,qualcomm snapdragon,4.4,37999,33999,10.53,6.83,unknown
+realme,6,128,7000,mediatek dimensity,4.4,17999,15999,11.11,6.72,full hd
+samsung,8,128,5000,samsung exynos,4.4,33999,19999,41.18,6.6,full hd
+tecno,8,128,5500,mediatek dimensity,4.3,19999,17999,10,6.78,unknown
+samsung,8,256,5000,samsung exynos,4.4,36999,21999,40.54,6.6,full hd
+samsung,8,128,5000,samsung exynos,4.4,33999,19999,41.18,6.6,full hd
+realme,8,128,6000,qualcomm snapdragon,4.4,28999,18999,34.48,6.83,unknown
+vivo,6,128,5500,mediatek dimensity,4.2,16499,12999,21.21,6.74,unknown
+samsung,12,256,4900,qualcomm snapdragon,4.7,99999,74999,25,6.7,quad hd
+infinix,12,256,5500,mediatek dimensity,4.4,34999,26999,22.86,6.78,unknown
+samsung,8,128,5000,samsung exynos,4.4,33999,19999,41.18,6.6,full hd
+samsung,6,128,5000,samsung exynos,4.3,22999,17499,23.91,6.7,full hd
+poco,12,256,5000,qualcomm snapdragon,4.3,35999,22999,36.11,6.67,unknown
+poco,12,256,7550,qualcomm snapdragon,4.4,35999,31999,11.11,6.83,unknown
+samsung,8,256,5000,samsung exynos,4.4,36999,21999,40.54,6.6,full hd
+samsung,6,128,5000,samsung exynos,4.3,22999,17499,23.91,6.7,full hd
+vivo,8,128,5000,mediatek dimensity,4.4,22999,18499,19.57,6.67,full hd
+vivo,8,128,5000,mediatek dimensity,4.4,22999,18499,19.57,6.67,full hd
+tecno,8,256,6000,mediatek dimensity,4.4,23999,18749,21.88,6.78,full hd
+tecno,8,128,6000,mediatek dimensity,4.4,21999,17749,19.32,6.78,full hd
+samsung,8,256,5000,samsung exynos,4.2,29999,21999,26.67,6.7,full hd
+samsung,6,128,5000,samsung exynos,4.3,25499,17499,31.37,6.7,full hd
+vivo,4,128,6500,qualcomm snapdragon,4.4,19999,14999,25,6.68,full hd
+samsung,4,128,5000,samsung exynos,4.3,16499,13388,18.86,6.7,unknown
+samsung,6,128,5000,samsung exynos,4.3,22999,17499,23.91,6.7,full hd
+samsung,6,128,5000,samsung exynos,4.3,22999,17499,23.91,6.7,full hd
+nothing,8,128,5000,mediatek dimensity,4.6,22999,20999,8.7,6.77,full hd
+samsung,4,128,5000,samsung exynos,4.1,13999,12995,7.17,6.7,unknown
+motorola,12,256,6000,mediatek dimensity,4.2,19999,15999,20,6.5,full hd
+vivo,6,128,5000,mediatek dimensity,4.4,15499,11499,25.81,6.56,unknown
+samsung,8,256,5000,samsung exynos,4.2,29999,21999,26.67,6.7,full hd
+samsung,6,128,5000,samsung exynos,4.3,25499,17499,31.37,6.7,full hd
+vivo,4,128,5000,mediatek dimensity,4.4,14499,10499,27.59,6.56,unknown
+tecno,6,128,5000,mediatek dimensity,4.3,15999,11999,25,6.67,unknown
+samsung,8,256,5000,samsung exynos,4.2,29999,21999,26.67,6.7,full hd
+samsung,8,128,5000,samsung exynos,4.2,26999,18999,29.63,6.7,full hd
+realme,8,128,6000,qualcomm snapdragon,4.5,23999,18591,22.53,6.7,unknown
+realme,8,128,6000,qualcomm snapdragon,4.4,28999,18999,34.48,6.83,unknown
+oppo,6,128,5100,mediatek dimensity,4.2,19999,13980,30.1,6.67,hd
+samsung,8,128,5000,samsung exynos,4.2,26999,18999,29.63,6.7,full hd
+google,16,256,4870,google tensor,4.6,,109999,0,6.3,quad hd
+motorola,12,256,6000,mediatek dimensity,4.3,40999,33999,17.07,6.7,unknown
+samsung,4,128,5000,samsung exynos,4.1,13999,12995,7.17,6.7,unknown
+samsung,8,128,5000,samsung exynos,4.2,26999,18999,29.63,6.7,full hd
+google,16,256,4870,google tensor,4.6,,109999,0,6.3,quad hd
+motorola,12,256,6000,mediatek dimensity,4.3,40999,33999,17.07,6.7,unknown
+iqoo,12,256,7300,qualcomm snapdragon,4.4,29999,26700,11,6.7,unknown
+motorola,4,128,5000,qualcomm snapdragon,4.3,12999,9999,23.08,6.5,hd
+oppo,8,128,5000,mediatek dimensity,4.4,32999,25999,21.21,6.7,full hd
+vivo,16,512,6510,mediatek dimensity,4.8,119999,109999,8.33,6.78,unknown
+vivo,16,512,6510,mediatek dimensity,4.8,119999,109999,8.33,6.78,unknown
+samsung,8,256,5000,samsung exynos,4,27499,21980,20.07,6.7,unknown
+tecno,4,128,6000,mediatek dimensity,4.3,11999,10999,8.33,6.74,unknown
+realme,8,256,7000,mediatek dimensity,4.3,,24999,0,6.57,full hd
+realme,8,128,7000,mediatek dimensity,4.3,,22999,0,6.57,full hd
+oppo,8,128,7000,mediatek dimensity,4.3,27999,24999,10.71,6.57,full hd
+realme,8,256,7000,mediatek dimensity,4.3,,24999,0,6.57,full hd
+samsung,4,64,5000,mediatek dimensity,4.1,13999,9999,28.57,6.7,hd
+vivo,8,128,6500,mediatek dimensity,4.4,34999,29999,14.29,6.77,full hd
+oppo,12,256,6000,mediatek dimensity,4.4,36999,23999,35.14,6.7,full hd
+tecno,6,128,5000,mediatek dimensity,4.3,15999,11999,25,6.67,unknown
+oppo,4,64,5100,mediatek dimensity,4.2,14999,11990,20.06,6.67,hd
+oppo,4,64,5100,mediatek dimensity,4.2,14999,10499,30,6.67,hd
+vivo,8,256,5000,mediatek dimensity,4.4,24999,20499,18,6.67,full hd
+oppo,12,256,6000,mediatek dimensity,4.4,36999,23999,35.14,6.7,full hd
+samsung,8,256,4000,qualcomm snapdragon,4.6,79999,51999,35,6.2,full hd
